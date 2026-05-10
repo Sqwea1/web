@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Салон мобильной связи</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.add-btn {
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.card {
+    border: 2px solid teal;
+    padding: 20px;
+    margin: 15px auto;
+    width: 400px;
+    position: relative;
+    border-radius: 10px;
+}
+
+.actions {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+}
+
+.controls {
+    margin: 15px;
+}
+
+.chat-btn {
+    margin-top: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <h2>Товары</h2>
+    <button class="add-btn" onclick="add()">+</button>
+</div>
+
+<div class="controls">
+    <input id="search" placeholder="Поиск по названию">
+    <button onclick="search()">Поиск</button>
+    <button onclick="sortAZ()">Сортировка A-Z</button>
+</div>
+
+<div id="list"></div>
+
+<br>
+
+<button onclick="prev()">Назад</button>
+<span id="page"></span>
+<button onclick="next()">Вперёд</button>
+
+<br><br>
+
+<a href="/chat">
+    <button class="chat-btn">Перейти в чат (угадай число)</button>
+</a>
+
+<script src="app.js"></script>
+
+</body>
+</html>
